@@ -399,7 +399,7 @@ button:focus {
 /*UPDATED BELOW TO FIT BANNER IMAGE*/
 .banner_area .banner_inner .overlay {
   background: url(../img/banner/banner.jpg) no-repeat scroll center center;
-  background-size: 1300px 650px;
+  background-size: cover;
   position: absolute;
   left: 0;
   right: 0;
@@ -510,6 +510,12 @@ button:focus {
   background: #f9f9ff;
 }
 
+/* p_120 is shared with the footer, so tighten the gallery spacing only */
+.home_gallery_area.p_120 {
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+
 .home_gallery_area .button_more {
   text-align: center;
   margin-top: 80px;
@@ -518,24 +524,29 @@ button:focus {
 .isotope_fillter {
   background: #ffffff;
   border: 1px solid #eeeeee;
-  margin-bottom: 80px;
+  margin-bottom: 30px;
+  overflow: hidden;
 }
 
 /*CHANGED GALLERY FILTER TO BE 2 SO THAT IT GOES TO NEW LINK WHEN CLICKED ON*/
+/* 11 columns splits the 22 links into two equal, full-width rows */
 .isotope_fillter .gallery_filter_2 {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
   list-style: none;
   padding-left: 0;
-  margin-bottom: 0;
+  /* Offset by 1px so the first row/column dividers hide under the container
+     border, keeping every visible line a single 1px #eeeeee */
+  margin: -1px 0 0 -1px;
 }
 
 .isotope_fillter .gallery_filter_2 li {
-  flex: 1 1 8%;
   text-align: center;
   list-style: none;
   border-left: 1px solid #eeeeee;
+  border-top: 1px solid #eeeeee;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .isotope_fillter .gallery_filter_2 li a {
@@ -544,16 +555,13 @@ button:focus {
   font-weight: 600;
   text-transform: uppercase;
   color: #222222;
-  line-height: 44px;
-  display: block;
-  padding: 0px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0px 6px;
   margin: 0px;
   white-space: nowrap;
-}
-
-.isotope_fillter .gallery_filter_2 li:last-child {
-  border-right: 1px solid #eeeeee;
-  margin-right: 0px;
 }
 
 /*.isotope_fillter .gallery_filter li:hover a, .isotope_fillter .gallery_filter li.active a {

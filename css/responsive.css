@@ -4,6 +4,12 @@
 	}
 }
 @media (max-width:1199px){
+	/* Mid-desktop Bootstrap container is 960px, so 11-col cells are ~83px.
+	   Drop side padding so "South Africa" still fits on one line. */
+	.isotope_fillter .gallery_filter_2 li a {
+		padding: 0;
+	}
+
 	/* Main Menu Area css
 	============================================================================================ */
    .header_area .navbar .search {
@@ -28,11 +34,11 @@
 }
 
 @media (max-width:991px){
-	.isotope_fillter .gallery_filter_2 li {
-		flex: 1 1 12%;
+	.isotope_fillter .gallery_filter_2 {
+		grid-template-columns: repeat(6, 1fr);
 	}
 	.isotope_fillter .gallery_filter_2 li a {
-		padding: 0px 8px;
+		padding: 0px 4px;
 		font-size: 10px;
 	}
 
@@ -189,16 +195,14 @@
 		padding-top: 70px;
 		padding-bottom: 70px;
 	}
-	.isotope_fillter .gallery_filter_2 li a {
-		padding: 0px 4px;
-		font-size: 10px;
-		white-space: normal;
-		line-height: 36px;
+	.isotope_fillter .gallery_filter_2 {
+		grid-template-columns: repeat(4, 1fr);
 	}
-	.isotope_fillter .gallery_filter_2 li{
-		flex: 0 0 25%;
-		max-width: 25%;
-		box-sizing: border-box;
+	.isotope_fillter .gallery_filter_2 li a {
+		/* 4-col phone cells are ~86px; keep "South Africa" on one line */
+		padding: 0;
+		font-size: 11px;
+		min-height: 44px;
 	}
 	.h_gallery_item {
 		max-width: 383px;
@@ -278,7 +282,7 @@
 	/* End Home Banner Area css
 	============================================================================================ */
 	.isotope_fillter .gallery_filter_2 li a {
-		font-size: 10px;
+		font-size: 11px;
 	}
 	.t_slider .item .media {
 		display: block;
@@ -292,7 +296,7 @@
 		max-width: 50%;
 	}
 	.banner_area .banner_inner .banner_content h2 {
-		font-size: 40px;
+		font-size: 26px;
 	}
 	/* Blog Page Area css
 	============================================================================================ */

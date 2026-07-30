@@ -28,6 +28,14 @@
 }
 
 @media (max-width:991px){
+	.isotope_fillter .gallery_filter_2 li {
+		flex: 1 1 12%;
+	}
+	.isotope_fillter .gallery_filter_2 li a {
+		padding: 0px 8px;
+		font-size: 10px;
+	}
+
 	/* Main Menu Area css
 	============================================================================================ */
     .navbar-toggler {
@@ -190,6 +198,7 @@
 	.isotope_fillter .gallery_filter_2 li{
 		flex: 0 0 25%;
 		max-width: 25%;
+		box-sizing: border-box;
 	}
 	.h_gallery_item {
 		max-width: 383px;

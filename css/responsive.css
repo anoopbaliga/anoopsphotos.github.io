@@ -37,6 +37,14 @@
 	.isotope_fillter .gallery_filter_2 {
 		grid-template-columns: repeat(6, 1fr);
 	}
+	/* 22 links leave 2 empty cells in the last row at both 6 and 4 columns;
+	   this filler closes the row so the dividers don't dangle */
+	.isotope_fillter .gallery_filter_2::after {
+		content: "";
+		grid-column: span 2;
+		border-left: 1px solid #eeeeee;
+		border-top: 1px solid #eeeeee;
+	}
 	.isotope_fillter .gallery_filter_2 li a {
 		padding: 0px 4px;
 		font-size: 10px;

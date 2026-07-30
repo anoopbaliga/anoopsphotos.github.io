@@ -4,6 +4,12 @@
 	}
 }
 @media (max-width:1199px){
+	/* Mid-desktop Bootstrap container is 960px, so 11-col cells are ~83px.
+	   Drop side padding so "South Africa" still fits on one line. */
+	.isotope_fillter .gallery_filter_2 li a {
+		padding: 0;
+	}
+
 	/* Main Menu Area css
 	============================================================================================ */
    .header_area .navbar .search {
@@ -193,7 +199,8 @@
 		grid-template-columns: repeat(4, 1fr);
 	}
 	.isotope_fillter .gallery_filter_2 li a {
-		padding: 0px 4px;
+		/* 4-col phone cells are ~86px; keep "South Africa" on one line */
+		padding: 0;
 		font-size: 11px;
 		min-height: 44px;
 	}

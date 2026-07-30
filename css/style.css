@@ -523,25 +523,32 @@ button:focus {
 
 /*CHANGED GALLERY FILTER TO BE 2 SO THAT IT GOES TO NEW LINK WHEN CLICKED ON*/
 .isotope_fillter .gallery_filter_2 {
-  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
 }
 
 .isotope_fillter .gallery_filter_2 li {
-  display: inline-block;
+  flex: 1 1 8%;
+  text-align: center;
+  list-style: none;
   border-left: 1px solid #eeeeee;
-  margin-right: -4px;
 }
 
 .isotope_fillter .gallery_filter_2 li a {
-  font-size: 12px;
+  font-size: 11px;
   font-family: "Poppins", sans-serif;
   font-weight: 600;
   text-transform: uppercase;
   color: #222222;
-  line-height: 48px;
-  display: inline-block;
-  padding: 0px 30px;
+  line-height: 44px;
+  display: block;
+  padding: 0px 10px;
   margin: 0px;
+  white-space: nowrap;
 }
 
 .isotope_fillter .gallery_filter_2 li:last-child {

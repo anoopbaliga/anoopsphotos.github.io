@@ -28,6 +28,14 @@
 }
 
 @media (max-width:991px){
+	.isotope_fillter .gallery_filter_2 li {
+		flex: 1 1 12%;
+	}
+	.isotope_fillter .gallery_filter_2 li a {
+		padding: 0px 8px;
+		font-size: 10px;
+	}
+
 	/* Main Menu Area css
 	============================================================================================ */
     .navbar-toggler {
@@ -181,12 +189,16 @@
 		padding-top: 70px;
 		padding-bottom: 70px;
 	}
-	.isotope_fillter .gallery_filter li a {
-		padding: 0px 0px;
-		display: block;
+	.isotope_fillter .gallery_filter_2 li a {
+		padding: 0px 4px;
+		font-size: 10px;
+		white-space: normal;
+		line-height: 36px;
 	}
-	.isotope_fillter .gallery_filter li{
-		width: calc(100% / 4);
+	.isotope_fillter .gallery_filter_2 li{
+		flex: 0 0 25%;
+		max-width: 25%;
+		box-sizing: border-box;
 	}
 	.h_gallery_item {
 		max-width: 383px;
@@ -265,7 +277,7 @@
 	}
 	/* End Home Banner Area css
 	============================================================================================ */
-	.isotope_fillter .gallery_filter li a {
+	.isotope_fillter .gallery_filter_2 li a {
 		font-size: 10px;
 	}
 	.t_slider .item .media {

@@ -11,22 +11,29 @@
 	background: #ffffff;
 	border: 1px solid #eeeeee;
 	margin-bottom: 80px;
-	.gallery_filter{
-		text-align: center;
+	.gallery_filter_2{
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		list-style: none;
+		padding-left: 0;
+		margin-bottom: 0;
 		li{
-			display: inline-block;
+			flex: 1 1 8%;
+			text-align: center;
+			list-style: none;
 			border-left: 1px solid #eeeeee;
-			margin-right: -4px;
 			a{
-				font-size: 12px;
+				font-size: 11px;
 				font-family: $pop;
 				font-weight: 600;
 				text-transform: uppercase; 
 				color: $dip;
-				line-height: 48px;
-				display: inline-block;
-				padding: 0px 30px;
+				line-height: 44px;
+				display: block;
+				padding: 0px 10px;
 				margin: 0px;
+				white-space: nowrap;
 			}
 			&:last-child{
 				border-right: 1px solid #eeeeee;

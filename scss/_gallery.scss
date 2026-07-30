@@ -7,37 +7,45 @@
 		margin-top: 80px;
 	}
 }
+/* p_120 is shared with the footer, so tighten the gallery spacing only */
+.home_gallery_area.p_120{
+	padding-top: 30px;
+	padding-bottom: 60px;
+}
 .isotope_fillter{
 	background: #ffffff;
 	border: 1px solid #eeeeee;
-	margin-bottom: 80px;
+	margin-bottom: 30px;
+	overflow: hidden;
+	/* 11 columns splits the 22 links into two equal, full-width rows */
 	.gallery_filter_2{
-		display: flex;
-		flex-wrap: wrap;
-		justify-content: center;
+		display: grid;
+		grid-template-columns: repeat(11, 1fr);
 		list-style: none;
 		padding-left: 0;
-		margin-bottom: 0;
+		/* Offset by 1px so the first row/column dividers hide under the container
+		   border, keeping every visible line a single 1px #eeeeee */
+		margin: -1px 0 0 -1px;
 		li{
-			flex: 1 1 8%;
 			text-align: center;
 			list-style: none;
 			border-left: 1px solid #eeeeee;
+			border-top: 1px solid #eeeeee;
+			min-width: 0;
+			overflow: hidden;
 			a{
 				font-size: 11px;
 				font-family: $pop;
 				font-weight: 600;
 				text-transform: uppercase; 
 				color: $dip;
-				line-height: 44px;
-				display: block;
-				padding: 0px 10px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				min-height: 44px;
+				padding: 0px 6px;
 				margin: 0px;
 				white-space: nowrap;
-			}
-			&:last-child{
-				border-right: 1px solid #eeeeee;
-				margin-right: 0px;
 			}
 			&:hover, &.active{
 				a{

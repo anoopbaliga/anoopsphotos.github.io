@@ -561,7 +561,11 @@ button:focus {
   min-height: 44px;
   padding: 0px 6px;
   margin: 0px;
-  white-space: nowrap;
+  /* Cells are ~72px wide at the narrowest desktop container, so
+     long labels must wrap rather than be clipped by the li */
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.3;
 }
 
 /*.isotope_fillter .gallery_filter li:hover a, .isotope_fillter .gallery_filter li.active a {

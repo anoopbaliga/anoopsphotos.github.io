@@ -1,4 +1,4 @@
-/*----------------------------------------------------
+/* ----------------------------------------------------
 @File: Default Styles
 @Author: Rocky
 @URL: http://wethemez.com
@@ -8,7 +8,7 @@ This file contains the styling for the actual theme, this
 is the file you need to edit to change the look of the
 theme.
 ---------------------------------------------------- */
-/*=====================================================================
+/* =====================================================================
 @Template Name: Bitmap
 @Author: Rocky
 @Developed By: Rocky
@@ -26,24 +26,25 @@ Table of Content:
 06/ breadcrumb
 07/ about
 08/ team
-09/ project 
-10/ price 
-11/ team 
-12/ blog 
-13/ video  
-14/ features  
-15/ career  
-16/ contact 
+09/ project
+10/ price
+11/ team
+12/ blog
+13/ video
+14/ features
+15/ career
+16/ contact
 17/ footer
 
-=====================================================================*/
-/*----------------------------------------------------*/
-/*font Variables*/
-/*Color Variables*/
-/*=================== fonts ====================*/
+===================================================================== */
+/* ---------------------------------------------------- */
+/* font Variables */
+/* Color Variables */
+/* =================== fonts ==================== */
 @import url("https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700");
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 .list {
   list-style: none;
   margin: 0px;
@@ -138,8 +139,8 @@ button:focus {
 
 /* End Main Title Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 .header_area {
   position: absolute;
   width: 100%;
@@ -288,8 +289,8 @@ button:focus {
   font-weight: 600;
 }
 
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 /* Home Banner Area css
 ============================================================================================ */
 .home_banner_area {
@@ -396,7 +397,7 @@ button:focus {
   min-height: 400px;
 }
 
-/*UPDATED BELOW TO FIT BANNER IMAGE*/
+/* UPDATED BELOW TO FIT BANNER IMAGE */
 .banner_area .banner_inner .overlay {
   background: url(../img/banner/banner.jpg) no-repeat scroll center center;
   background-size: cover;
@@ -428,8 +429,7 @@ button:focus {
   text-decoration: underline;
 }
 
-.banner_area .banner_inner .banner_content h5.banner_lead a:hover,
-.banner_area .banner_inner .banner_content h5.banner_lead a:focus {
+.banner_area .banner_inner .banner_content h5.banner_lead a:hover, .banner_area .banner_inner .banner_content h5.banner_lead a:focus {
   color: #FFDEAD;
   text-decoration: underline;
 }
@@ -467,8 +467,8 @@ button:focus {
 
 /* End Home Banner Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 /* Button Area css
 ============================================================================================ */
 .theme_btn {
@@ -518,8 +518,8 @@ button:focus {
 
 /* End Button Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 /* Home Galllery Area css
 ============================================================================================ */
 .home_gallery_area {
@@ -544,15 +544,16 @@ button:focus {
   overflow: hidden;
 }
 
-/*CHANGED GALLERY FILTER TO BE 2 SO THAT IT GOES TO NEW LINK WHEN CLICKED ON*/
+/* CHANGED GALLERY FILTER TO BE 2 SO THAT IT GOES TO NEW LINK WHEN CLICKED ON */
 /* 11 columns splits the 22 links into two equal, full-width rows */
 .isotope_fillter .gallery_filter_2 {
   display: grid;
   grid-template-columns: repeat(11, 1fr);
   list-style: none;
   padding-left: 0;
+
   /* Offset by 1px so the first row/column dividers hide under the container
-     border, keeping every visible line a single 1px #eeeeee */
+  border, keeping every visible line a single 1px #eeeeee */
   margin: -1px 0 0 -1px;
 }
 
@@ -580,12 +581,11 @@ button:focus {
   white-space: nowrap;
 }
 
-/*.isotope_fillter .gallery_filter li:hover a, .isotope_fillter .gallery_filter li.active a {
+/* .isotope_fillter .gallery_filter li:hover a, .isotope_fillter .gallery_filter li.active a {
   background: #fcdc00;
   -webkit-box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.1);
   box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.1);
-}
-*/
+} */
 .isotope_fillter .gallery_filter_2 li:hover a, .isotope_fillter .gallery_filter_2 li.active a {
   background: #fcdc00;
   -webkit-box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.1);
@@ -664,8 +664,8 @@ button:focus {
 
 /* End Home Galllery Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 /* Testimonials Area css
 ============================================================================================ */
 .testimonials_area {
@@ -774,8 +774,8 @@ button:focus {
 
 /* End Testimonials Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 /* Service Area css
 ============================================================================================ */
 .service_inner {
@@ -868,8 +868,8 @@ button:focus {
 
 /* End Find View Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 /* Instagram Area css
 ============================================================================================ */
 .instagram_area .insta_btn {
@@ -910,9 +910,9 @@ button:focus {
 
 /* End Instagram Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
-/*================= latest_blog_area css =============*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
+/* ================= latest_blog_area css ============= */
 .latest_blog_area {
   background: #f9f9ff;
 }
@@ -978,7 +978,7 @@ button:focus {
   margin-left: 2px;
 }
 
-/*========= blog_categorie_area css ===========*/
+/* ========= blog_categorie_area css =========== */
 .blog_categorie_area {
   background: #f9f9ff;
   padding-top: 80px;
@@ -1043,7 +1043,7 @@ button:focus {
   background: rgba(248, 182, 0, 0.85);
 }
 
-/*============ blog_left_sidebar css ==============*/
+/* ============ blog_left_sidebar css ============== */
 .blog_area {
   background: #f9f9ff;
   padding-top: 80px;
@@ -1432,8 +1432,7 @@ button:focus {
   font-weight: 600;
 }
 
-.blog-pagination .page-item:last-child .page-link,
-.blog-pagination .page-item:first-child .page-link {
+.blog-pagination .page-item:last-child .page-link, .blog-pagination .page-item:first-child .page-link {
   border-radius: 0;
 }
 
@@ -1444,7 +1443,7 @@ button:focus {
   border-color: #eee;
 }
 
-/*============ Start Blog Single Styles  =============*/
+/* ============ Start Blog Single Styles  ============= */
 .single-post-area {
   padding-top: 80px;
   padding-bottom: 80px;
@@ -1643,9 +1642,11 @@ button:focus {
   .comments-area .comment-list .single-comment h5 {
     font-size: 12px;
   }
+
   .comments-area .comment-list .single-comment .date {
     font-size: 11px;
   }
+
   .comments-area .comment-list .single-comment .comment {
     font-size: 10px;
   }
@@ -1788,13 +1789,13 @@ button:focus {
 
 .comment-form .primary-btn:hover {
   border-color: #fcdc00 !important;
-  color: #fff  !important;
+  color: #fff !important;
 }
 
-/*============ End Blog Single Styles  =============*/
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
-/*============== contact_area css ================*/
+/* ============ End Blog Single Styles  ============= */
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
+/* ============== contact_area css ================ */
 .mapBox {
   height: 420px;
   margin-bottom: 80px;
@@ -1924,9 +1925,9 @@ button:focus {
 
 /* End Contact Success and error Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
-/*============== Elements Area css ================*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
+/* ============== Elements Area css ================ */
 .mb-20 {
   margin-bottom: 20px;
 }
@@ -1976,8 +1977,8 @@ button:focus {
   color: #fcdc00;
 }
 
-/*============== End Elements Area css ================*/
-/*==============Elements Button Area css ================*/
+/* ============== End Elements Area css ================ */
+/* ==============Elements Button Area css ================ */
 .elements_button {
   background: #f9f9ff;
 }
@@ -2173,11 +2174,11 @@ button:focus {
   padding-bottom: 0px;
 }
 
-/*==============End Elements Button Area css ================*/
+/* ==============End Elements Button Area css ================ */
 /* =================================== */
-/*  Elements Page Styles
+/* Elements Page Styles
 /* =================================== */
-/*---------- Start Elements Page -------------*/
+/* ---------- Start Elements Page ------------- */
 .whole-wrap {
   background-color: #f9f9ff;
 }
@@ -2249,7 +2250,7 @@ button:focus {
   margin: 0;
 }
 
-/*---------- End Elements Page -------------*/
+/* ---------- End Elements Page ------------- */
 .sample-text-area {
   background: #f9f9ff;
   padding: 100px 0 70px 0;
@@ -3427,8 +3428,8 @@ h1, h2, h3, h4, h5, h6 {
   right: 20px;
 }
 
-/*---------------------------------------------------- */
-/*----------------------------------------------------*/
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
 /* Footer Area css
 ============================================================================================ */
 .footer_area {
@@ -3562,6 +3563,4 @@ h1, h2, h3, h4, h5, h6 {
 
 /* End Footer Area css
 ============================================================================================ */
-/*---------------------------------------------------- */
-
-/*# sourceMappingURL=style.css.map */
+/* ---------------------------------------------------- */

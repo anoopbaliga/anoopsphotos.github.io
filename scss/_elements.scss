@@ -1,215 +1,259 @@
-/*============== Elements Area css ================*/
-
-.mb-20{
-	margin-bottom: 20px;
-}
-.mb-30{
-	margin-bottom: 30px;
+/* ============== Elements Area css ================ */
+.mb-20 {
+  margin-bottom: 20px;
 }
 
-.sample-text-area{
-	padding: 100px 0px;
-	background: #f9f9ff;
-	.title_color{
-		margin-bottom: 30px;
-	}
-	p{
-		line-height: 26px;
-		b{
-			font-weight: bold;
-			color: $baseColor;
-		}
-		i{
-			color: $baseColor;
-			font-style: italic;
-		}
-		sup{
-			color: $baseColor;
-			font-style: italic;
-		}
-		sub{
-			color: $baseColor;
-			font-style: italic;
-		}
-		del{
-			color: $baseColor;
-		}
-		u{
-			color: $baseColor;
-		}
-	}
+.mb-30 {
+  margin-bottom: 30px;
 }
 
-/*============== End Elements Area css ================*/
+.sample-text-area {
+  padding: 100px 0px;
+  background: #f9f9ff;
 
-/*==============Elements Button Area css ================*/
-.elements_button{
-	background: #f9f9ff;
-	.title_color{
-		margin-bottom: 30px;
-		color: $dip;
-	}
-}
-.title_color{
-	color: $dip;
-}
-.button-group-area{
-	margin-top: 15px;
-	&:nth-child(odd){
-		margin-top: 40px;
-	}
-	&:first-child{
-		margin-top: 0px;
-	}
-	.theme_btn{
-		margin-right: 10px;
-	}
-	.white_btn{
-		margin-right: 10px;
-	}
-	.link{
-		text-decoration: underline;
-		color: $dip;
-		background: transparent;
-		&:hover{
-			color: #fff;
-		}
-	}
-	.disable{
-		background: transparent;
-		color: #007bff;
-		cursor: not-allowed;
-		&:before{
-			display: none;
-		}
-	}
-}
-.primary{
-	background: #52c5fd;
-	&:before{
-		background: #2faae6;
-	}
-}
-.success{
-	background: #4cd3e3;
-	&:before{
-		background: #2ebccd;
-	}
-}
-.info{
-	background: #38a4ff;
-	&:before{
-		background: #298cdf;
-	}
-}
-.warning{
-	background: #f4e700;
-	&:before{
-		background: #e1d608;
-	}
-}
-.danger{
-	background: #f54940;
-	&:before{
-		background: #e13b33;
-	}
-}
-.border_btn{
-	
-}
-.primary-border{
-	background: transparent;
-	border: 1px solid #52c5fd;
-	color: #52c5fd;
-	&:before{
-		background: #52c5fd;
-	}
-}
-.success-border{
-	background: transparent;
-	border: 1px solid #4cd3e3;
-	color: #4cd3e3;
-	&:before{
-		background: #4cd3e3;
-	}
-}
-.info-border{
-	background: transparent;
-	border: 1px solid #38a4ff;
-	color: #38a4ff;
-	&:before{
-		background: #38a4ff;
-	}
-}
-.warning-border{
-	background: #fff;
-	border: 1px solid #f4e700;
-	color: #f4e700;
-	&:before{
-		background: #f4e700;
-	}
-}
-.danger-border{
-	background: transparent;
-	border: 1px solid #f54940;
-	color: #f54940;
-	&:before{
-		background: #f54940;
-	}
-}
-.link-border{
-	background: transparent;
-	border: 1px solid $baseColor;
-	color: $baseColor;
-	&:before{
-		background: $baseColor;
-	}
-}
-.radius{
-	border-radius: 3px;
-}
-.circle{
-	border-radius: 20px;
-}
-.arrow{
-	span{
-		padding-left: 5px;
-	}
-}
-.e-large{
-	line-height: 50px;
-	padding-top: 0px;
-	padding-bottom: 0px;
-}
-.large{
-	line-height: 45px;
-	padding-top: 0px;
-	padding-bottom: 0px;
-}
-.medium{
-	line-height: 30px;
-	padding-top: 0px;
-	padding-bottom: 0px;
-}
-.small{
-	line-height: 25px;
-	padding-top: 0px;
-	padding-bottom: 0px;
-}
-.general{
-	line-height: 38px;
-	padding-top: 0px;
-	padding-bottom: 0px;
-}
-/*==============End Elements Button Area css ================*/
+  .title_color {
+    margin-bottom: 30px;
+  }
 
+  p {
+    line-height: 26px;
 
+    b {
+      font-weight: bold;
+      color: $baseColor;
+    }
 
+    i {
+      color: $baseColor;
+      font-style: italic;
+    }
 
+    sup {
+      color: $baseColor;
+      font-style: italic;
+    }
+
+    sub {
+      color: $baseColor;
+      font-style: italic;
+    }
+
+    del {
+      color: $baseColor;
+    }
+
+    u {
+      color: $baseColor;
+    }
+  }
+}
+
+/* ============== End Elements Area css ================ */
+/* ==============Elements Button Area css ================ */
+.elements_button {
+  background: #f9f9ff;
+
+  .title_color {
+    margin-bottom: 30px;
+    color: $dip;
+  }
+}
+
+.title_color {
+  color: $dip;
+}
+
+.button-group-area {
+  margin-top: 15px;
+
+  &:nth-child(odd) {
+    margin-top: 40px;
+  }
+
+  &:first-child {
+    margin-top: 0px;
+  }
+
+  .theme_btn {
+    margin-right: 10px;
+  }
+
+  .white_btn {
+    margin-right: 10px;
+  }
+
+  .link {
+    text-decoration: underline;
+    color: $dip;
+    background: transparent;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  .disable {
+    background: transparent;
+    color: #007bff;
+    cursor: not-allowed;
+
+    &:before {
+      display: none;
+    }
+  }
+}
+
+.primary {
+  background: #52c5fd;
+
+  &:before {
+    background: #2faae6;
+  }
+}
+
+.success {
+  background: #4cd3e3;
+
+  &:before {
+    background: #2ebccd;
+  }
+}
+
+.info {
+  background: #38a4ff;
+
+  &:before {
+    background: #298cdf;
+  }
+}
+
+.warning {
+  background: #f4e700;
+
+  &:before {
+    background: #e1d608;
+  }
+}
+
+.danger {
+  background: #f54940;
+
+  &:before {
+    background: #e13b33;
+  }
+}
+
+.border_btn {}
+
+.primary-border {
+  background: transparent;
+  border: 1px solid #52c5fd;
+  color: #52c5fd;
+
+  &:before {
+    background: #52c5fd;
+  }
+}
+
+.success-border {
+  background: transparent;
+  border: 1px solid #4cd3e3;
+  color: #4cd3e3;
+
+  &:before {
+    background: #4cd3e3;
+  }
+}
+
+.info-border {
+  background: transparent;
+  border: 1px solid #38a4ff;
+  color: #38a4ff;
+
+  &:before {
+    background: #38a4ff;
+  }
+}
+
+.warning-border {
+  background: #fff;
+  border: 1px solid #f4e700;
+  color: #f4e700;
+
+  &:before {
+    background: #f4e700;
+  }
+}
+
+.danger-border {
+  background: transparent;
+  border: 1px solid #f54940;
+  color: #f54940;
+
+  &:before {
+    background: #f54940;
+  }
+}
+
+.link-border {
+  background: transparent;
+  border: 1px solid $baseColor;
+  color: $baseColor;
+
+  &:before {
+    background: $baseColor;
+  }
+}
+
+.radius {
+  border-radius: 3px;
+}
+
+.circle {
+  border-radius: 20px;
+}
+
+.arrow {
+  span {
+    padding-left: 5px;
+  }
+}
+
+.e-large {
+  line-height: 50px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.large {
+  line-height: 45px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.medium {
+  line-height: 30px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.small {
+  line-height: 25px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.general {
+  line-height: 38px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+/* ==============End Elements Button Area css ================ */
 /* =================================== */
-/*  Elements Page Styles
+/* Elements Page Styles
 /* =================================== */
-/*---------- Start Elements Page -------------*/
+/* ---------- Start Elements Page ------------- */
 .whole-wrap {
   background-color: #f9f9ff;
 }
@@ -281,9 +325,7 @@
   margin: 0;
 }
 
-/*---------- End Elements Page -------------*/
-
-
+/* ---------- End Elements Page ------------- */
 .sample-text-area {
   background: #f9f9ff;
   padding: 100px 0 70px 0;
@@ -1109,10 +1151,11 @@ h1, h2, h3, h4, h5, h6 {
   cursor: pointer;
   border: 1px solid #f1f1f1;
 }
-.single-defination{
-	h4{
-		color: $dip;
-	}
+
+.single-defination {
+  h4 {
+    color: $dip;
+  }
 }
 
 .primary-checkbox input:checked + label {
@@ -1314,15 +1357,18 @@ h1, h2, h3, h4, h5, h6 {
   cursor: not-allowed;
   z-index: 3;
 }
-.unordered-list{
-	list-style: none;
-	padding: 0px;
-	margin: 0px;
+
+.unordered-list {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
 }
-.ordered-list{
-	list-style: none;
-	padding: 0px;
+
+.ordered-list {
+  list-style: none;
+  padding: 0px;
 }
+
 .disabled-radio input:checked + label {
   background: url(../img/elements/disabled-radio.png) no-repeat center center/cover;
   border: none;
@@ -1410,9 +1456,11 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   padding: 10px 0 10px 0px;
 }
-.mt-10{
-	margin-top: 10px;
+
+.mt-10 {
+  margin-top: 10px;
 }
+
 .form-select .nice-select .list .option {
   font-weight: 300;
   -webkit-transition: all 0.3s ease 0s;
@@ -1443,7 +1491,3 @@ h1, h2, h3, h4, h5, h6 {
 .form-select .nice-select::after {
   right: 20px;
 }
-
-
-
-

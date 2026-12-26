@@ -418,6 +418,22 @@ button:focus {
   padding-top: 60px;
 }
 
+/* Replaces the repeated inline color and underline on the intro line. */
+.banner_area .banner_inner .banner_content h5.banner_lead {
+  color: #ffffff;
+}
+
+.banner_area .banner_inner .banner_content h5.banner_lead a {
+  color: #FFDEAD;
+  text-decoration: underline;
+}
+
+.banner_area .banner_inner .banner_content h5.banner_lead a:hover,
+.banner_area .banner_inner .banner_content h5.banner_lead a:focus {
+  color: #FFDEAD;
+  text-decoration: underline;
+}
+
 .banner_area .banner_inner .banner_content .page_link a {
   font-size: 14px;
   color: #fff;

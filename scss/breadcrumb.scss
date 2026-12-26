@@ -106,6 +106,19 @@
 				margin-bottom: 15px;
 				padding-top: 60px;
 			}
+			/* Replaces the repeated inline color and underline on the intro line. */
+			h5.banner_lead{
+				color: #ffffff;
+				a{
+					color: #FFDEAD;
+					text-decoration: underline;
+					&:hover,
+					&:focus{
+						color: #FFDEAD;
+						text-decoration: underline;
+					}
+				}
+			}
 			.page_link{
 				a{
 					font-size: 14px;

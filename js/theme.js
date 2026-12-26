@@ -24,7 +24,7 @@
                 });
             });
 
-            $(".gallery_filter li").on('click',function(){
+            $(".gallery_filter li").on('click', function () {
                 $(".gallery_filter li").removeClass("active");
                 $(this).addClass("active");
 

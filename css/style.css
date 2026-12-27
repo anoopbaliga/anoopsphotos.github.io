@@ -535,7 +535,7 @@ button:focus {
 }
 
 /* CHANGED GALLERY FILTER TO BE 2 SO THAT IT GOES TO NEW LINK WHEN CLICKED ON */
-/* The longest label takes two cells so the 23 links fill 24, which divides evenly
+/* Favorites takes two cells so the 23 links fill 24, which divides evenly
 into the 12-, 6- and 4-column layouts */
 .isotope_fillter .gallery_filter_2 {
   display: grid;
@@ -557,7 +557,7 @@ into the 12-, 6- and 4-column layouts */
   overflow: hidden;
 }
 
-.isotope_fillter .gallery_filter_2 li.tab_wide {
+.isotope_fillter .gallery_filter_2 li:first-child {
   grid-column: span 2;
 }
 

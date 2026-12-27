@@ -419,19 +419,9 @@ button:focus {
   padding-top: 60px;
 }
 
-/* Replaces the repeated inline color and underline on the intro line. */
+/* Replaces the repeated inline color on the intro line. */
 .banner_area .banner_inner .banner_content h5.banner_lead {
   color: #ffffff;
-}
-
-.banner_area .banner_inner .banner_content h5.banner_lead a {
-  color: #FFDEAD;
-  text-decoration: underline;
-}
-
-.banner_area .banner_inner .banner_content h5.banner_lead a:hover, .banner_area .banner_inner .banner_content h5.banner_lead a:focus {
-  color: #FFDEAD;
-  text-decoration: underline;
 }
 
 .banner_area .banner_inner .banner_content .page_link a {
@@ -545,10 +535,11 @@ button:focus {
 }
 
 /* CHANGED GALLERY FILTER TO BE 2 SO THAT IT GOES TO NEW LINK WHEN CLICKED ON */
-/* 11 columns splits the 22 links into two equal, full-width rows */
+/* Favorites takes two cells so the 23 links fill 24, which divides evenly
+into the 12-, 6- and 4-column layouts */
 .isotope_fillter .gallery_filter_2 {
   display: grid;
-  grid-template-columns: repeat(11, 1fr);
+  grid-template-columns: repeat(12, 1fr);
   list-style: none;
   padding-left: 0;
 
@@ -564,6 +555,10 @@ button:focus {
   border-top: 1px solid #eeeeee;
   min-width: 0;
   overflow: hidden;
+}
+
+.isotope_fillter .gallery_filter_2 li:first-child {
+  grid-column: span 2;
 }
 
 .isotope_fillter .gallery_filter_2 li a {

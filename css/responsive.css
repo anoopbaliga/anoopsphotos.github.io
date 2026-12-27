@@ -5,10 +5,11 @@
 }
 
 @media (max-width:1199px) {
-  /* Mid-desktop Bootstrap container is 960px, so 11-col cells are ~83px.
-  Drop side padding so "South Africa" still fits on one line. */
+  /* Mid-desktop Bootstrap container is 960px, so 12-col cells are ~77px.
+  Drop side padding and a pixel of type so "South Africa" still fits on one line. */
   .isotope_fillter .gallery_filter_2 li a {
     padding: 0;
+    font-size: 10px;
   }
 
   /* Main Menu Area css
@@ -40,15 +41,6 @@
 @media (max-width:991px) {
   .isotope_fillter .gallery_filter_2 {
     grid-template-columns: repeat(6, 1fr);
-  }
-
-  /* 22 links leave 2 empty cells in the last row at both 6 and 4 columns;
-  this filler closes the row so the dividers don't dangle */
-  .isotope_fillter .gallery_filter_2::after {
-    content: "";
-    grid-column: span 2;
-    border-left: 1px solid #eeeeee;
-    border-top: 1px solid #eeeeee;
   }
 
   .isotope_fillter .gallery_filter_2 li a {

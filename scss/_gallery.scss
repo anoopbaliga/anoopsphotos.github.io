@@ -21,7 +21,7 @@
   margin-bottom: 30px;
   overflow: hidden;
 
-  /* Favorites takes two cells so the 23 links fill 24, which divides evenly
+  /* The longest label takes two cells so the 23 links fill 24, which divides evenly
   into the 12-, 6- and 4-column layouts */
   .gallery_filter_2 {
     display: grid;
@@ -41,7 +41,7 @@
       min-width: 0;
       overflow: hidden;
 
-      &:first-child {
+      &.tab_wide {
         grid-column: span 2;
       }
 

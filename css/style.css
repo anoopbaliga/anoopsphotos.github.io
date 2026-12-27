@@ -535,11 +535,11 @@ button:focus {
 }
 
 /* CHANGED GALLERY FILTER TO BE 2 SO THAT IT GOES TO NEW LINK WHEN CLICKED ON */
-/* Favorites takes two cells so the 23 links fill 24, which divides evenly
-into the 12-, 6- and 4-column layouts */
+/* Favorites takes two cells so the 17 links fill 18, which divides evenly
+into the 9-, 6- and 3-column layouts */
 .isotope_fillter .gallery_filter_2 {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
+  grid-template-columns: repeat(9, 1fr);
   list-style: none;
   padding-left: 0;
 
